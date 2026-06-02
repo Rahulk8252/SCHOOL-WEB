@@ -1,0 +1,235 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#69717e;
+}
+
+/* TOPBAR */
+.topbar{
+    background:#001f3f;
+    color:white;
+    text-align:right;
+    padding:8px 20px;
+    font-size:14px;
+}
+
+/* HEADER */
+.header{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:15px;
+    background:white;
+    padding:15px;
+}
+
+.logo{
+    width:70px;
+}
+
+.header h1{
+    margin:0;
+    color:#001f3f;
+}
+
+.header p{
+    margin:0;
+    color:gray;
+}
+
+/* NAVBAR */
+.menu{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    background:#001f3f;
+    padding:12px;
+    flex-wrap:wrap;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.menu a:hover{
+    color:yellow;
+}
+
+/* HERO */
+.hero{
+    height:85vh;
+    background:url('school.jpeg') no-repeat center/cover;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+    position:relative;
+}
+
+.hero::after{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.5);
+}
+
+.hero-text{
+    position:relative;
+    z-index:2;
+}
+
+.hero h1{
+    font-size:45px;
+    margin:0;
+}
+
+.hero p{
+    font-size:20px;
+}
+
+.hero button{
+    padding:10px 20px;
+    background:yellow;
+    border:none;
+    font-weight:bold;
+    margin-top:10px;
+    cursor:pointer;
+}
+
+/* SECTIONS */
+.section{
+    padding:60px 20px;
+    text-align:center;
+    background:white;
+    margin:20px;
+    border-radius:10px;
+}
+
+/* FACILITIES */
+.card-box{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:#a97c7c;
+    padding:20px;
+    width:200px;
+    border-radius:10px;
+    font-weight:bold;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+/* GALLERY */
+.gallery-box{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(200px,1fr));
+    gap:15px;
+    margin-top:20px;
+}
+
+.gallery-box img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.gallery-box img:hover{
+    transform:scale(1.05);
+}
+
+/* CONTACT */
+.contact-box{
+    background:lightpink;
+    padding:20px;
+    border-radius:10px;
+}
+
+/* FOOTER */
+.footer{
+    background:#001f3f;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#374d63;   /* FULL PAGE LIGHT COLOR */
+}
+
+/* HEADER */
+.header{
+    background: linear-gradient(90deg,#ffffff,#dbe9ff);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:15px;
+    padding:15px;
+}
+
+/* NAVBAR */
+.menu{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    background:#404d5a;
+    padding:14px;
+}
+
+/* SECTION COMMON STYLE (IMPORTANT FIX) */
+.section{
+    padding:60px 20px;
+    text-align:center;
+    margin:20px;
+    border-radius:12px;
+    color:#8d7373;
+}
+
+/* DIFFERENT COLORS FOR NO WHITE SPACE */
+.about{
+    background:linear-gradient(135deg,#23323e,#3e522a);
+}
+
+.facilities{
+    background:linear-gradient(135deg,#98db74,#1B5E20);
+}
+
+.gallery{
+    background:linear-gradient(135deg,#261f14,#efa780);
+}
+
+
+/* CARDS */
+.card{
+    background:rgba(255,255,255,0.2);
+    padding:20px;
+    width:200px;
+    border-radius:10px;
+    backdrop-filter: blur(5px);
+}
+
+/* LINKS STYLE */
+.menu a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    padding:6px 12px;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+.menu a:hover{
+    background:yellow;
+    color:black;
+}
